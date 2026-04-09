@@ -1,0 +1,17 @@
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\GreetingSystem.Services.csproj.AssemblyReference.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\GreetingSystem.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\GreetingSystem.Services.AssemblyInfoInputs.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\GreetingSystem.Services.AssemblyInfo.cs
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\GreetingSystem.Services.csproj.CoreCompileInputs.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\bin\Debug\net9.0\GreetingSystem.Services.deps.json
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\bin\Debug\net9.0\GreetingSystem.Services.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\bin\Debug\net9.0\GreetingSystem.Services.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\bin\Debug\net9.0\GreetingSystem.Core.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\bin\Debug\net9.0\GreetingSystem.Data.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\bin\Debug\net9.0\GreetingSystem.Core.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\bin\Debug\net9.0\GreetingSystem.Data.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\Greeting.76E4D199.Up2Date
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\GreetingSystem.Services.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\refint\GreetingSystem.Services.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\GreetingSystem.Services.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Services\obj\Debug\net9.0\ref\GreetingSystem.Services.dll

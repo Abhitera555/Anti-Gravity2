@@ -1,0 +1,11 @@
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\bin\Debug\net9.0\GreetingSystem.Core.deps.json
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\bin\Debug\net9.0\GreetingSystem.Core.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\bin\Debug\net9.0\GreetingSystem.Core.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\obj\Debug\net9.0\GreetingSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\obj\Debug\net9.0\GreetingSystem.Core.AssemblyInfoInputs.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\obj\Debug\net9.0\GreetingSystem.Core.AssemblyInfo.cs
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\obj\Debug\net9.0\GreetingSystem.Core.csproj.CoreCompileInputs.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\obj\Debug\net9.0\GreetingSystem.Core.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\obj\Debug\net9.0\refint\GreetingSystem.Core.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\obj\Debug\net9.0\GreetingSystem.Core.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Core\obj\Debug\net9.0\ref\GreetingSystem.Core.dll

@@ -1,0 +1,17 @@
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\bin\Debug\net9.0\GreetingSystem.Data.deps.json
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\bin\Debug\net9.0\GreetingSystem.Data.runtimeconfig.json
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\bin\Debug\net9.0\GreetingSystem.Data.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\bin\Debug\net9.0\GreetingSystem.Data.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\bin\Debug\net9.0\GreetingSystem.Core.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\bin\Debug\net9.0\GreetingSystem.Core.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\GreetingSystem.Data.csproj.AssemblyReference.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\GreetingSystem.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\GreetingSystem.Data.AssemblyInfoInputs.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\GreetingSystem.Data.AssemblyInfo.cs
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\GreetingSystem.Data.csproj.CoreCompileInputs.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\Greeting.776FF0E5.Up2Date
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\GreetingSystem.Data.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\refint\GreetingSystem.Data.dll
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\GreetingSystem.Data.pdb
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\GreetingSystem.Data.genruntimeconfig.cache
+D:\Abhishek\Abhishek Revalsys\Core HR\Abhi\HR Points\Anti Gravity\backend\GreetingSystem.Data\obj\Debug\net9.0\ref\GreetingSystem.Data.dll
